@@ -1,0 +1,20 @@
+# Compiled binaries and build artifacts
+*.exe
+*.pdb
+*.dll
+bin/
+obj/
+
+# Runtime logs and user configuration
+killer.log
+killer.log.old
+settings.ini
+
+# IDE / OS files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+Thumbs.db
+Desktop.ini
